@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T18:26:36.027465+05:30",
-  "generated_at_ist": "2026-12-03 18:26 IST",
+  "generated_at": "2026-12-05T01:00:08.342144+05:30",
+  "generated_at_ist": "2026-12-05 01:00 IST",
   "universe_size": 248,
   "results_count": 243,
   "failed_count": 5,
-  "elapsed_seconds": 128.9,
+  "elapsed_seconds": 160.5,
   "results": [
     {
       "ticker": "ABB",
@@ -28,7 +28,7 @@
       "risk_reward": 1.33,
       "ema20": 7049.35,
       "ema50": 6977.77,
-      "ema200": 6702.27,
+      "ema200": 6707.77,
       "volume_ratio": 0.69,
       "patterns": []
     },
@@ -53,7 +53,7 @@
       "risk_reward": 1.33,
       "ema20": 2657.74,
       "ema50": 2715.71,
-      "ema200": 2677.44,
+      "ema200": 2679.84,
       "volume_ratio": 0.72,
       "patterns": []
     },
@@ -79,7 +79,7 @@
       "risk_reward": 1.33,
       "ema20": 1325.57,
       "ema50": 1330.39,
-      "ema200": 1272.84,
+      "ema200": 1272.91,
       "volume_ratio": 0.48,
       "patterns": [
         "Hammer"
@@ -107,7 +107,7 @@
       "risk_reward": 1.33,
       "ema20": 1887.22,
       "ema50": 1841.73,
-      "ema200": 1722.64,
+      "ema200": 1723.31,
       "volume_ratio": 0.63,
       "patterns": [
         "Three White Soldiers"
@@ -136,7 +136,7 @@
       "risk_reward": 1.33,
       "ema20": 202.73,
       "ema50": 201.78,
-      "ema200": 194.77,
+      "ema200": 194.58,
       "volume_ratio": 0.89,
       "patterns": [
         "Hammer"
@@ -165,7 +165,7 @@
       "risk_reward": 1.33,
       "ema20": 1392.35,
       "ema50": 1397.91,
-      "ema200": 1348.78,
+      "ema200": 1348.97,
       "volume_ratio": 0.59,
       "patterns": [
         "Hammer",
@@ -194,7 +194,7 @@
       "risk_reward": 1.33,
       "ema20": 383.34,
       "ema50": 382.33,
-      "ema200": 421.17,
+      "ema200": 421.3,
       "volume_ratio": 0.51,
       "patterns": []
     },
@@ -221,7 +221,7 @@
       "risk_reward": 1.33,
       "ema20": 8901.96,
       "ema50": 8651.18,
-      "ema200": 8282.41,
+      "ema200": 8283.86,
       "volume_ratio": 0.68,
       "patterns": [
         "Bullish Marubozu",
@@ -249,7 +249,7 @@
       "risk_reward": 1.33,
       "ema20": 2538.84,
       "ema50": 2498.72,
-      "ema200": 2555.23,
+      "ema200": 2555.54,
       "volume_ratio": 0.61,
       "patterns": []
     },
@@ -275,7 +275,7 @@
       "risk_reward": 1.33,
       "ema20": 1363.65,
       "ema50": 1313.26,
-      "ema200": 1284.61,
+      "ema200": 1285.4,
       "volume_ratio": 0.68,
       "patterns": []
     },
@@ -300,7 +300,7 @@
       "risk_reward": 1.33,
       "ema20": 10558.56,
       "ema50": 10665.03,
-      "ema200": 10398.09,
+      "ema200": 10405.21,
       "volume_ratio": 0.86,
       "patterns": []
     },
@@ -325,7 +325,7 @@
       "risk_reward": 1.33,
       "ema20": 1837.37,
       "ema50": 1822.87,
-      "ema200": 1863.02,
+      "ema200": 1863.29,
       "volume_ratio": 1.04,
       "patterns": []
     },
@@ -343,7 +343,7 @@
       "rsi": 58.9,
       "macd": 362.319,
       "atr": 427.1,
-      "beta": 1.21,
+      "beta": 1.22,
       "entry": 12056.0,
       "stop_loss": 11415.35,
       "target1": 12910.2,
@@ -351,7 +351,7 @@
       "risk_reward": 1.33,
       "ema20": 11636.57,
       "ema50": 11272.75,
-      "ema200": 10870.81,
+      "ema200": 10862.09,
       "volume_ratio": 1.18,
       "patterns": []
     },
@@ -377,7 +377,7 @@
       "risk_reward": 1.33,
       "ema20": 1075.76,
       "ema50": 1043.97,
-      "ema200": 1007.89,
+      "ema200": 1008.54,
       "volume_ratio": 0.99,
       "patterns": [
         "Bullish Engulfing"
@@ -405,7 +405,7 @@
       "risk_reward": 1.33,
       "ema20": 270.3,
       "ema50": 257.59,
-      "ema200": 257.37,
+      "ema200": 257.47,
       "volume_ratio": 0.71,
       "patterns": [
         "Doji"
@@ -434,7 +434,7 @@
       "risk_reward": 1.33,
       "ema20": 403.68,
       "ema50": 396.36,
-      "ema200": 403.67,
+      "ema200": 403.95,
       "volume_ratio": 1.53,
       "patterns": []
     },
@@ -461,8 +461,8 @@
       "risk_reward": 1.33,
       "ema20": 2076.61,
       "ema50": 2004.42,
-      "ema200": 1935.08,
-      "volume_ratio": 1.09,
+      "ema200": 1936.58,
+      "volume_ratio": 1.1,
       "patterns": [
         "Hammer"
       ]
@@ -481,15 +481,15 @@
       "rsi": 69.0,
       "macd": 1400.992,
       "atr": 1297.97,
-      "beta": 1.08,
+      "beta": 1.07,
       "entry": 53415.0,
       "stop_loss": 51468.04,
       "target1": 56010.94,
       "target2": 57308.91,
       "risk_reward": 1.33,
       "ema20": 50374.83,
-      "ema50": 48498.41,
-      "ema200": 43211.93,
+      "ema50": 48498.42,
+      "ema200": 43234.42,
       "volume_ratio": 0.69,
       "patterns": []
     },
@@ -514,7 +514,7 @@
       "risk_reward": 1.33,
       "ema20": 303.18,
       "ema50": 303.18,
-      "ema200": 312.92,
+      "ema200": 312.72,
       "volume_ratio": 0.57,
       "patterns": []
     },
@@ -538,8 +538,8 @@
       "target2": 5228.9,
       "risk_reward": 1.33,
       "ema20": 4886.8,
-      "ema50": 4894.15,
-      "ema200": 5198.87,
+      "ema50": 4894.16,
+      "ema200": 5203.24,
       "volume_ratio": 1.02,
       "patterns": []
     },
@@ -565,7 +565,7 @@
       "risk_reward": 1.33,
       "ema20": 3850.13,
       "ema50": 3660.85,
-      "ema200": 3434.16,
+      "ema200": 3435.35,
       "volume_ratio": 1.05,
       "patterns": []
     },
@@ -591,8 +591,8 @@
       "target2": 1294.15,
       "risk_reward": 1.33,
       "ema20": 1193.6,
-      "ema50": 1177.56,
-      "ema200": 1092.38,
+      "ema50": 1177.57,
+      "ema200": 1092.45,
       "volume_ratio": 0.27,
       "patterns": [
         "Hammer",
@@ -611,7 +611,7 @@
       "rsi": 48.8,
       "macd": 2.217,
       "atr": 3.53,
-      "beta": 1.25,
+      "beta": 1.24,
       "entry": 128.38,
       "stop_loss": 123.09,
       "target1": 135.44,
@@ -619,7 +619,7 @@
       "risk_reward": 1.33,
       "ema20": 130.11,
       "ema50": 127.06,
-      "ema200": 129.44,
+      "ema200": 129.55,
       "volume_ratio": 0.93,
       "patterns": []
     },
@@ -646,7 +646,7 @@
       "risk_reward": 1.33,
       "ema20": 811.14,
       "ema50": 829.85,
-      "ema200": 820.33,
+      "ema200": 820.17,
       "volume_ratio": 0.89,
       "patterns": [
         "Bullish Engulfing"
@@ -673,7 +673,7 @@
       "risk_reward": 1.33,
       "ema20": 1787.59,
       "ema50": 1745.08,
-      "ema200": 1707.6,
+      "ema200": 1708.18,
       "volume_ratio": 0.3,
       "patterns": []
     },
@@ -700,7 +700,7 @@
       "risk_reward": 1.33,
       "ema20": 1420.58,
       "ema50": 1398.91,
-      "ema200": 1394.5,
+      "ema200": 1395.6,
       "volume_ratio": 2.46,
       "patterns": []
     },
@@ -724,7 +724,7 @@
       "risk_reward": 1.33,
       "ema20": 392.45,
       "ema50": 396.36,
-      "ema200": 400.76,
+      "ema200": 401.06,
       "volume_ratio": 0.51,
       "patterns": []
     },
@@ -749,7 +749,7 @@
       "risk_reward": 1.33,
       "ema20": 4261.94,
       "ema50": 4486.23,
-      "ema200": 4826.69,
+      "ema200": 4822.07,
       "volume_ratio": 0.77,
       "patterns": []
     },
@@ -775,8 +775,8 @@
       "target2": 13667.37,
       "risk_reward": 1.33,
       "ema20": 11392.82,
-      "ema50": 10445.6,
-      "ema200": 8462.04,
+      "ema50": 10445.61,
+      "ema200": 8463.23,
       "volume_ratio": 0.97,
       "patterns": [
         "Three White Soldiers"
@@ -804,7 +804,7 @@
       "risk_reward": 1.33,
       "ema20": 772.01,
       "ema50": 728.81,
-      "ema200": 669.96,
+      "ema200": 670.07,
       "volume_ratio": 0.77,
       "patterns": [
         "Hammer"
@@ -832,7 +832,7 @@
       "risk_reward": 1.33,
       "ema20": 3497.27,
       "ema50": 3524.64,
-      "ema200": 3789.84,
+      "ema200": 3790.15,
       "volume_ratio": 0.62,
       "patterns": [
         "Hammer",
@@ -862,7 +862,7 @@
       "risk_reward": 1.33,
       "ema20": 1370.2,
       "ema50": 1318.95,
-      "ema200": 1265.4,
+      "ema200": 1265.14,
       "volume_ratio": 1.5,
       "patterns": [
         "Bullish Marubozu"
@@ -890,7 +890,7 @@
       "risk_reward": 1.33,
       "ema20": 7893.03,
       "ema50": 7666.61,
-      "ema200": 7442.72,
+      "ema200": 7444.28,
       "volume_ratio": 0.58,
       "patterns": []
     },
@@ -915,7 +915,7 @@
       "risk_reward": 1.33,
       "ema20": 186.21,
       "ema50": 180.4,
-      "ema200": 171.54,
+      "ema200": 171.57,
       "volume_ratio": 1.1,
       "patterns": []
     },
@@ -940,7 +940,7 @@
       "risk_reward": 1.33,
       "ema20": 905.31,
       "ema50": 892.11,
-      "ema200": 967.41,
+      "ema200": 968.4,
       "volume_ratio": 0.67,
       "patterns": []
     },
@@ -966,7 +966,7 @@
       "risk_reward": 1.33,
       "ema20": 3103.6,
       "ema50": 3089.14,
-      "ema200": 3024.61,
+      "ema200": 3025.47,
       "volume_ratio": 0.85,
       "patterns": []
     },
@@ -992,7 +992,7 @@
       "risk_reward": 1.33,
       "ema20": 5048.43,
       "ema50": 4921.95,
-      "ema200": 4645.66,
+      "ema200": 4650.78,
       "volume_ratio": 0.67,
       "patterns": []
     },
@@ -1017,7 +1017,7 @@
       "risk_reward": 1.33,
       "ema20": 1392.46,
       "ema50": 1358.01,
-      "ema200": 1331.07,
+      "ema200": 1332.22,
       "volume_ratio": 0.66,
       "patterns": []
     },
@@ -1044,7 +1044,7 @@
       "risk_reward": 1.33,
       "ema20": 2612.06,
       "ema50": 2536.56,
-      "ema200": 2530.33,
+      "ema200": 2530.31,
       "volume_ratio": 0.48,
       "patterns": [
         "Doji"
@@ -1073,7 +1073,7 @@
       "risk_reward": 1.33,
       "ema20": 821.71,
       "ema50": 778.32,
-      "ema200": 789.38,
+      "ema200": 789.1,
       "volume_ratio": 0.57,
       "patterns": [
         "Doji"
@@ -1099,7 +1099,7 @@
       "risk_reward": 1.33,
       "ema20": 577.94,
       "ema50": 563.08,
-      "ema200": 591.15,
+      "ema200": 591.9,
       "volume_ratio": 0.79,
       "patterns": []
     },
@@ -1123,7 +1123,7 @@
       "risk_reward": 1.33,
       "ema20": 919.08,
       "ema50": 931.27,
-      "ema200": 949.05,
+      "ema200": 948.59,
       "volume_ratio": 0.51,
       "patterns": []
     },
@@ -1150,7 +1150,7 @@
       "risk_reward": 1.33,
       "ema20": 2059.18,
       "ema50": 1992.91,
-      "ema200": 2072.3,
+      "ema200": 2073.49,
       "volume_ratio": 0.93,
       "patterns": [
         "Hammer"
@@ -1177,7 +1177,7 @@
       "risk_reward": 1.33,
       "ema20": 540.33,
       "ema50": 546.01,
-      "ema200": 556.73,
+      "ema200": 556.09,
       "volume_ratio": 0.69,
       "patterns": []
     },
@@ -1202,7 +1202,7 @@
       "risk_reward": 1.33,
       "ema20": 1585.74,
       "ema50": 1502.99,
-      "ema200": 1405.59,
+      "ema200": 1405.19,
       "volume_ratio": 0.78,
       "patterns": []
     },
@@ -1228,7 +1228,7 @@
       "risk_reward": 1.33,
       "ema20": 12.04,
       "ema50": 12.52,
-      "ema200": 12.54,
+      "ema200": 12.55,
       "volume_ratio": 1.72,
       "patterns": [
         "Inverted Hammer"
@@ -1255,8 +1255,8 @@
       "target2": 5920.32,
       "risk_reward": 1.33,
       "ema20": 5462.06,
-      "ema50": 5251.28,
-      "ema200": 5061.49,
+      "ema50": 5251.27,
+      "ema200": 5047.9,
       "volume_ratio": 0.45,
       "patterns": [
         "Hammer"
@@ -1284,17 +1284,18 @@
       "risk_reward": 1.33,
       "ema20": 1140.94,
       "ema50": 1114.97,
-      "ema200": 1164.75,
+      "ema200": 1166.3,
       "volume_ratio": 0.69,
       "patterns": []
     },
     {
       "ticker": "IOC",
       "price": 141.96,
-      "signal": "WATCH",
-      "confidence": "Low",
-      "score": 2,
+      "signal": "BUY",
+      "confidence": "Medium",
+      "score": 3,
       "reasons": [
+        "Above EMA200",
         "RSI healthy (50.4)",
         "Near lower Bollinger"
       ],
@@ -1309,7 +1310,7 @@
       "risk_reward": 1.33,
       "ema20": 142.76,
       "ema50": 139.64,
-      "ema200": 141.99,
+      "ema200": 141.88,
       "volume_ratio": 0.51,
       "patterns": []
     },
@@ -1334,8 +1335,8 @@
       "risk_reward": 1.33,
       "ema20": 295.07,
       "ema50": 283.32,
-      "ema200": 292.58,
-      "volume_ratio": 0.8,
+      "ema200": 292.79,
+      "volume_ratio": 0.81,
       "patterns": []
     },
     {
@@ -1359,7 +1360,7 @@
       "risk_reward": 1.33,
       "ema20": 1124.39,
       "ema50": 1112.62,
-      "ema200": 1110.44,
+      "ema200": 1109.41,
       "volume_ratio": 0.52,
       "patterns": []
     },
@@ -1385,7 +1386,7 @@
       "risk_reward": 1.33,
       "ema20": 1316.33,
       "ema50": 1295.26,
-      "ema200": 1253.67,
+      "ema200": 1254.26,
       "volume_ratio": 0.57,
       "patterns": []
     },
@@ -1410,7 +1411,7 @@
       "risk_reward": 1.33,
       "ema20": 496.89,
       "ema50": 468.1,
-      "ema200": 426.1,
+      "ema200": 425.92,
       "volume_ratio": 0.54,
       "patterns": []
     },
@@ -1435,7 +1436,7 @@
       "risk_reward": 1.33,
       "ema20": 4092.34,
       "ema50": 3994.63,
-      "ema200": 3947.53,
+      "ema200": 3947.16,
       "volume_ratio": 0.78,
       "patterns": []
     },
@@ -1460,7 +1461,7 @@
       "risk_reward": 1.33,
       "ema20": 4246.14,
       "ema50": 4227.73,
-      "ema200": 4464.05,
+      "ema200": 4473.02,
       "volume_ratio": 0.81,
       "patterns": []
     },
@@ -1477,7 +1478,7 @@
       "rsi": 56.9,
       "macd": 107.129,
       "atr": 89.72,
-      "beta": 1.45,
+      "beta": 1.44,
       "entry": 3391.0,
       "stop_loss": 3256.42,
       "target1": 3570.43,
@@ -1485,7 +1486,7 @@
       "risk_reward": 1.33,
       "ema20": 3351.59,
       "ema50": 3215.7,
-      "ema200": 3220.26,
+      "ema200": 3222.13,
       "volume_ratio": 0.48,
       "patterns": []
     },
@@ -1509,8 +1510,8 @@
       "target2": 14612.32,
       "risk_reward": 1.33,
       "ema20": 13247.04,
-      "ema50": 12772.29,
-      "ema200": 13313.16,
+      "ema50": 12772.28,
+      "ema200": 13305.71,
       "volume_ratio": 0.47,
       "patterns": []
     },
@@ -1537,7 +1538,7 @@
       "risk_reward": 1.33,
       "ema20": 1020.37,
       "ema50": 983.85,
-      "ema200": 1008.66,
+      "ema200": 1008.48,
       "volume_ratio": 1.03,
       "patterns": [
         "Bullish Marubozu",
@@ -1567,7 +1568,7 @@
       "risk_reward": 1.33,
       "ema20": 164.68,
       "ema50": 162.14,
-      "ema200": 148.08,
+      "ema200": 148.17,
       "volume_ratio": 1.07,
       "patterns": []
     },
@@ -1593,7 +1594,7 @@
       "risk_reward": 1.33,
       "ema20": 2602.29,
       "ema50": 2668.01,
-      "ema200": 3011.51,
+      "ema200": 3006.31,
       "volume_ratio": 0.9,
       "patterns": [
         "Inverted Hammer"
@@ -1621,7 +1622,7 @@
       "risk_reward": 1.33,
       "ema20": 1294.04,
       "ema50": 1305.13,
-      "ema200": 1337.21,
+      "ema200": 1337.25,
       "volume_ratio": 0.55,
       "patterns": [
         "Hammer"
@@ -1668,7 +1669,7 @@
       "rsi": 51.2,
       "macd": 0.257,
       "atr": 3.6,
-      "beta": -0.0,
+      "beta": -0.01,
       "entry": 223.44,
       "stop_loss": 218.04,
       "target1": 230.64,
@@ -1676,7 +1677,7 @@
       "risk_reward": 1.33,
       "ema20": 223.07,
       "ema50": 223.42,
-      "ema200": 232.98,
+      "ema200": 233.16,
       "volume_ratio": 0.55,
       "patterns": []
     },
@@ -1701,7 +1702,7 @@
       "risk_reward": 1.33,
       "ema20": 327.88,
       "ema50": 332.36,
-      "ema200": 359.28,
+      "ema200": 359.29,
       "volume_ratio": 0.52,
       "patterns": []
     },
@@ -1727,7 +1728,7 @@
       "risk_reward": 1.33,
       "ema20": 1569.4,
       "ema50": 1551.32,
-      "ema200": 1524.43,
+      "ema200": 1524.95,
       "volume_ratio": 0.62,
       "patterns": []
     },
@@ -1752,7 +1753,7 @@
       "risk_reward": 1.33,
       "ema20": 143.12,
       "ema50": 132.57,
-      "ema200": 119.23,
+      "ema200": 119.21,
       "volume_ratio": 0.5,
       "patterns": []
     },
@@ -1776,7 +1777,7 @@
       "risk_reward": 1.33,
       "ema20": 7629.98,
       "ema50": 7907.95,
-      "ema200": 8228.69,
+      "ema200": 8239.02,
       "volume_ratio": 0.65,
       "patterns": []
     },
@@ -1802,7 +1803,7 @@
       "risk_reward": 1.33,
       "ema20": 264.32,
       "ema50": 261.58,
-      "ema200": 268.97,
+      "ema200": 269.03,
       "volume_ratio": 0.96,
       "patterns": []
     },
@@ -1827,8 +1828,8 @@
       "target2": 36253.09,
       "risk_reward": 1.33,
       "ema20": 30732.78,
-      "ema50": 30445.9,
-      "ema200": 29640.31,
+      "ema50": 30445.81,
+      "ema200": 29489.56,
       "volume_ratio": 0.48,
       "patterns": []
     },
@@ -1854,7 +1855,7 @@
       "risk_reward": 1.33,
       "ema20": 1339.89,
       "ema50": 1299.91,
-      "ema200": 1327.29,
+      "ema200": 1327.01,
       "volume_ratio": 1.53,
       "patterns": []
     },
@@ -1880,7 +1881,7 @@
       "risk_reward": 1.33,
       "ema20": 1808.52,
       "ema50": 1768.92,
-      "ema200": 1815.05,
+      "ema200": 1817.62,
       "volume_ratio": 0.56,
       "patterns": []
     },
@@ -1905,7 +1906,7 @@
       "risk_reward": 1.33,
       "ema20": 1099.71,
       "ema50": 1052.73,
-      "ema200": 1021.85,
+      "ema200": 1021.6,
       "volume_ratio": 0.53,
       "patterns": []
     },
@@ -1930,8 +1931,8 @@
       "target2": 4095.07,
       "risk_reward": 1.33,
       "ema20": 3625.03,
-      "ema50": 3635.75,
-      "ema200": 3596.04,
+      "ema50": 3635.76,
+      "ema200": 3598.84,
       "volume_ratio": 0.76,
       "patterns": []
     },
@@ -1957,8 +1958,8 @@
       "target2": 22322.98,
       "risk_reward": 1.33,
       "ema20": 19353.55,
-      "ema50": 19336.06,
-      "ema200": 17798.87,
+      "ema50": 19336.07,
+      "ema200": 17808.01,
       "volume_ratio": 1.02,
       "patterns": [
         "Three White Soldiers"
@@ -2015,7 +2016,7 @@
       "risk_reward": 1.33,
       "ema20": 1879.66,
       "ema50": 1854.9,
-      "ema200": 1833.88,
+      "ema200": 1834.86,
       "volume_ratio": 0.64,
       "patterns": [
         "Doji"
@@ -2042,7 +2043,7 @@
       "risk_reward": 1.33,
       "ema20": 1109.93,
       "ema50": 1070.05,
-      "ema200": 1079.18,
+      "ema200": 1079.89,
       "volume_ratio": 0.61,
       "patterns": []
     },
@@ -2066,7 +2067,7 @@
       "risk_reward": 1.33,
       "ema20": 267.86,
       "ema50": 279.33,
-      "ema200": 315.79,
+      "ema200": 315.75,
       "volume_ratio": 0.59,
       "patterns": []
     },
@@ -2090,7 +2091,7 @@
       "risk_reward": 1.33,
       "ema20": 335.77,
       "ema50": 346.35,
-      "ema200": 368.95,
+      "ema200": 369.01,
       "volume_ratio": 0.57,
       "patterns": []
     },
@@ -2115,7 +2116,7 @@
       "risk_reward": 1.33,
       "ema20": 170.44,
       "ema50": 175.61,
-      "ema200": 182.79,
+      "ema200": 182.78,
       "volume_ratio": 0.62,
       "patterns": []
     },
@@ -2141,8 +2142,8 @@
       "target2": 2730.71,
       "risk_reward": 1.33,
       "ema20": 2489.63,
-      "ema50": 2408.27,
-      "ema200": 2427.03,
+      "ema50": 2408.28,
+      "ema200": 2431.06,
       "volume_ratio": 0.7,
       "patterns": []
     },
@@ -2167,7 +2168,7 @@
       "risk_reward": 1.33,
       "ema20": 896.27,
       "ema50": 862.35,
-      "ema200": 789.62,
+      "ema200": 790.47,
       "volume_ratio": 0.85,
       "patterns": []
     },
@@ -2194,7 +2195,7 @@
       "risk_reward": 1.33,
       "ema20": 4683.14,
       "ema50": 4683.08,
-      "ema200": 4516.29,
+      "ema200": 4514.81,
       "volume_ratio": 1.04,
       "patterns": [
         "Doji"
@@ -2214,7 +2215,7 @@
       "rsi": 66.3,
       "macd": 104.493,
       "atr": 110.2,
-      "beta": 0.33,
+      "beta": 0.32,
       "entry": 5067.0,
       "stop_loss": 4901.7,
       "target1": 5287.4,
@@ -2222,7 +2223,7 @@
       "risk_reward": 1.33,
       "ema20": 4870.4,
       "ema50": 4798.81,
-      "ema200": 4580.4,
+      "ema200": 4586.73,
       "volume_ratio": 0.41,
       "patterns": []
     },
@@ -2249,7 +2250,7 @@
       "risk_reward": 1.33,
       "ema20": 3228.55,
       "ema50": 3077.1,
-      "ema200": 3047.9,
+      "ema200": 3050.25,
       "volume_ratio": 1.09,
       "patterns": [
         "Doji"
@@ -2269,7 +2270,7 @@
       "rsi": 49.2,
       "macd": 62.525,
       "atr": 125.36,
-      "beta": 1.16,
+      "beta": 1.15,
       "entry": 4390.0,
       "stop_loss": 4201.96,
       "target1": 4640.72,
@@ -2277,7 +2278,7 @@
       "risk_reward": 1.33,
       "ema20": 4439.76,
       "ema50": 4309.98,
-      "ema200": 3986.35,
+      "ema200": 3987.59,
       "volume_ratio": 0.56,
       "patterns": []
     },
@@ -2302,7 +2303,7 @@
       "risk_reward": 1.33,
       "ema20": 12313.7,
       "ema50": 11857.1,
-      "ema200": 11526.71,
+      "ema200": 11528.13,
       "volume_ratio": 1.19,
       "patterns": []
     },
@@ -2327,8 +2328,8 @@
       "risk_reward": 1.33,
       "ema20": 205.11,
       "ema50": 194.17,
-      "ema200": 177.56,
-      "volume_ratio": 0.66,
+      "ema200": 177.65,
+      "volume_ratio": 0.67,
       "patterns": []
     },
     {
@@ -2352,7 +2353,7 @@
       "risk_reward": 1.33,
       "ema20": 427.78,
       "ema50": 427.51,
-      "ema200": 447.93,
+      "ema200": 448.14,
       "volume_ratio": 0.69,
       "patterns": [
         "Hammer"
@@ -2378,7 +2379,7 @@
       "risk_reward": 1.33,
       "ema20": 244.34,
       "ema50": 250.29,
-      "ema200": 340.56,
+      "ema200": 340.3,
       "volume_ratio": 0.7,
       "patterns": []
     },
@@ -2402,7 +2403,7 @@
       "risk_reward": 1.33,
       "ema20": 190.93,
       "ema50": 185.91,
-      "ema200": 192.04,
+      "ema200": 192.22,
       "volume_ratio": 0.61,
       "patterns": []
     },
@@ -2427,7 +2428,7 @@
       "risk_reward": 1.33,
       "ema20": 1883.11,
       "ema50": 1973.08,
-      "ema200": 2254.04,
+      "ema200": 2256.07,
       "volume_ratio": 1.84,
       "patterns": []
     },
@@ -2452,7 +2453,7 @@
       "risk_reward": 1.33,
       "ema20": 81.09,
       "ema50": 80.56,
-      "ema200": 89.09,
+      "ema200": 89.1,
       "volume_ratio": 0.45,
       "patterns": []
     },
@@ -2477,7 +2478,7 @@
       "risk_reward": 1.33,
       "ema20": 364.05,
       "ema50": 347.47,
-      "ema200": 309.31,
+      "ema200": 309.14,
       "volume_ratio": 0.78,
       "patterns": []
     },
@@ -2502,7 +2503,7 @@
       "risk_reward": 1.33,
       "ema20": 222.4,
       "ema50": 223.31,
-      "ema200": 239.69,
+      "ema200": 239.8,
       "volume_ratio": 0.51,
       "patterns": []
     },
@@ -2528,7 +2529,7 @@
       "risk_reward": 1.33,
       "ema20": 2046.44,
       "ema50": 2049.12,
-      "ema200": 2066.44,
+      "ema200": 2065.39,
       "volume_ratio": 0.42,
       "patterns": [
         "Doji"
@@ -2558,7 +2559,7 @@
       "risk_reward": 1.33,
       "ema20": 3105.75,
       "ema50": 3083.91,
-      "ema200": 3142.64,
+      "ema200": 3138.39,
       "volume_ratio": 1.63,
       "patterns": [
         "Morning Star"
@@ -2587,7 +2588,7 @@
       "risk_reward": 1.33,
       "ema20": 341.83,
       "ema50": 339.84,
-      "ema200": 338.71,
+      "ema200": 338.67,
       "volume_ratio": 1.0,
       "patterns": [
         "Hammer"
@@ -2614,7 +2615,7 @@
       "risk_reward": 1.33,
       "ema20": 429.48,
       "ema50": 428.83,
-      "ema200": 421.26,
+      "ema200": 420.93,
       "volume_ratio": 0.77,
       "patterns": []
     },
@@ -2658,15 +2659,15 @@
       "rsi": 54.1,
       "macd": 110.641,
       "atr": 182.54,
-      "beta": 0.7,
+      "beta": 0.69,
       "entry": 6148.0,
       "stop_loss": 5874.19,
       "target1": 6513.08,
       "target2": 6695.62,
       "risk_reward": 1.33,
       "ema20": 6106.76,
-      "ema50": 5905.04,
-      "ema200": 5611.88,
+      "ema50": 5905.05,
+      "ema200": 5622.15,
       "volume_ratio": 0.4,
       "patterns": []
     },
@@ -2692,8 +2693,8 @@
       "target2": 2301.59,
       "risk_reward": 1.33,
       "ema20": 2047.91,
-      "ema50": 1975.58,
-      "ema200": 1757.28,
+      "ema50": 1975.59,
+      "ema200": 1761.85,
       "volume_ratio": 0.45,
       "patterns": [
         "Doji"
@@ -2721,7 +2722,7 @@
       "risk_reward": 1.33,
       "ema20": 2039.34,
       "ema50": 2044.41,
-      "ema200": 2147.74,
+      "ema200": 2148.75,
       "volume_ratio": 1.34,
       "patterns": []
     },
@@ -2747,7 +2748,7 @@
       "risk_reward": 1.33,
       "ema20": 1800.22,
       "ema50": 1738.41,
-      "ema200": 1556.54,
+      "ema200": 1557.76,
       "volume_ratio": 1.23,
       "patterns": []
     },
@@ -2773,7 +2774,7 @@
       "risk_reward": 1.33,
       "ema20": 363.8,
       "ema50": 366.74,
-      "ema200": 386.42,
+      "ema200": 384.57,
       "volume_ratio": 1.75,
       "patterns": []
     },
@@ -2797,7 +2798,7 @@
       "risk_reward": 1.33,
       "ema20": 5178.7,
       "ema50": 5207.42,
-      "ema200": 5358.07,
+      "ema200": 5359.05,
       "volume_ratio": 0.47,
       "patterns": []
     },
@@ -2823,7 +2824,7 @@
       "risk_reward": 1.33,
       "ema20": 3344.7,
       "ema50": 3376.06,
-      "ema200": 3224.35,
+      "ema200": 3226.21,
       "volume_ratio": 0.37,
       "patterns": []
     },
@@ -2850,7 +2851,7 @@
       "risk_reward": 1.33,
       "ema20": 26854.3,
       "ema50": 26515.09,
-      "ema200": 26555.77,
+      "ema200": 26552.43,
       "volume_ratio": 1.51,
       "patterns": []
     },
@@ -2877,7 +2878,7 @@
       "risk_reward": 1.33,
       "ema20": 2743.23,
       "ema50": 2690.52,
-      "ema200": 2578.87,
+      "ema200": 2578.2,
       "volume_ratio": 0.68,
       "patterns": [
         "Three White Soldiers"
@@ -2905,7 +2906,7 @@
       "risk_reward": 1.33,
       "ema20": 1841.91,
       "ema50": 1874.08,
-      "ema200": 1752.19,
+      "ema200": 1753.12,
       "volume_ratio": 0.98,
       "patterns": [
         "Doji"
@@ -2933,7 +2934,7 @@
       "risk_reward": 1.33,
       "ema20": 2411.02,
       "ema50": 2238.74,
-      "ema200": 1740.47,
+      "ema200": 1740.22,
       "volume_ratio": 0.39,
       "patterns": []
     },
@@ -2958,7 +2959,7 @@
       "risk_reward": 1.33,
       "ema20": 437.27,
       "ema50": 417.83,
-      "ema200": 440.9,
+      "ema200": 441.42,
       "volume_ratio": 0.46,
       "patterns": []
     },
@@ -2985,8 +2986,8 @@
       "risk_reward": 1.33,
       "ema20": 811.12,
       "ema50": 812.41,
-      "ema200": 867.91,
-      "volume_ratio": 4.21,
+      "ema200": 867.09,
+      "volume_ratio": 4.22,
       "patterns": []
     },
     {
@@ -3005,7 +3006,7 @@
       "rsi": 73.8,
       "macd": 13.827,
       "atr": 19.88,
-      "beta": 0.38,
+      "beta": 0.39,
       "entry": 625.7,
       "stop_loss": 595.88,
       "target1": 665.46,
@@ -3013,7 +3014,7 @@
       "risk_reward": 1.33,
       "ema20": 580.45,
       "ema50": 568.15,
-      "ema200": 540.61,
+      "ema200": 540.3,
       "volume_ratio": 1.35,
       "patterns": [
         "Three White Soldiers"
@@ -3042,8 +3043,8 @@
       "target2": 2184.8,
       "risk_reward": 1.33,
       "ema20": 1986.38,
-      "ema50": 1949.05,
-      "ema200": 1763.02,
+      "ema50": 1949.06,
+      "ema200": 1765.51,
       "volume_ratio": 1.72,
       "patterns": [
         "Inverted Hammer"
@@ -3070,7 +3071,7 @@
       "risk_reward": 1.33,
       "ema20": 881.61,
       "ema50": 830.17,
-      "ema200": 747.73,
+      "ema200": 747.3,
       "volume_ratio": 0.89,
       "patterns": []
     },
@@ -3096,7 +3097,7 @@
       "risk_reward": 1.33,
       "ema20": 427.03,
       "ema50": 435.88,
-      "ema200": 465.47,
+      "ema200": 465.62,
       "volume_ratio": 0.72,
       "patterns": [
         "Doji"
@@ -3123,7 +3124,7 @@
       "risk_reward": 1.33,
       "ema20": 125.35,
       "ema50": 126.13,
-      "ema200": 125.69,
+      "ema200": 125.86,
       "volume_ratio": 0.75,
       "patterns": []
     },
@@ -3149,7 +3150,7 @@
       "risk_reward": 1.33,
       "ema20": 631.34,
       "ema50": 611.41,
-      "ema200": 556.69,
+      "ema200": 555.68,
       "volume_ratio": 0.22,
       "patterns": []
     },
@@ -3173,7 +3174,7 @@
       "risk_reward": 1.33,
       "ema20": 204.4,
       "ema50": 206.42,
-      "ema200": 207.88,
+      "ema200": 207.72,
       "volume_ratio": 0.52,
       "patterns": []
     },
@@ -3197,7 +3198,7 @@
       "risk_reward": 1.33,
       "ema20": 1196.3,
       "ema50": 1206.53,
-      "ema200": 1193.57,
+      "ema200": 1195.18,
       "volume_ratio": 0.72,
       "patterns": []
     },
@@ -3223,7 +3224,7 @@
       "risk_reward": 1.33,
       "ema20": 1110.68,
       "ema50": 1172.36,
-      "ema200": 1453.3,
+      "ema200": 1454.61,
       "volume_ratio": 0.57,
       "patterns": [
         "Three White Soldiers",
@@ -3251,7 +3252,7 @@
       "risk_reward": 1.33,
       "ema20": 1773.74,
       "ema50": 1726.85,
-      "ema200": 1492.22,
+      "ema200": 1491.34,
       "volume_ratio": 0.55,
       "patterns": []
     },
@@ -3275,8 +3276,8 @@
       "target2": 393.6,
       "risk_reward": 1.33,
       "ema20": 356.16,
-      "ema50": 347.68,
-      "ema200": 313.85,
+      "ema50": 347.67,
+      "ema200": 313.63,
       "volume_ratio": 0.69,
       "patterns": []
     },
@@ -3303,7 +3304,7 @@
       "risk_reward": 1.33,
       "ema20": 447.28,
       "ema50": 436.24,
-      "ema200": 438.12,
+      "ema200": 438.09,
       "volume_ratio": 0.36,
       "patterns": [
         "Bullish Engulfing"
@@ -3330,7 +3331,7 @@
       "risk_reward": 1.33,
       "ema20": 1073.69,
       "ema50": 1095.31,
-      "ema200": 1228.55,
+      "ema200": 1232.38,
       "volume_ratio": 0.79,
       "patterns": []
     },
@@ -3356,7 +3357,7 @@
       "risk_reward": 1.33,
       "ema20": 428.93,
       "ema50": 423.73,
-      "ema200": 385.11,
+      "ema200": 384.88,
       "volume_ratio": 0.79,
       "patterns": []
     },
@@ -3382,7 +3383,7 @@
       "risk_reward": 1.33,
       "ema20": 2164.34,
       "ema50": 2064.28,
-      "ema200": 1897.94,
+      "ema200": 1897.2,
       "volume_ratio": 0.43,
       "patterns": []
     },
@@ -3407,7 +3408,7 @@
       "risk_reward": 1.33,
       "ema20": 2130.73,
       "ema50": 2171.52,
-      "ema200": 2389.0,
+      "ema200": 2388.24,
       "volume_ratio": 1.16,
       "patterns": []
     },
@@ -3431,7 +3432,7 @@
       "risk_reward": 1.33,
       "ema20": 1150.17,
       "ema50": 1213.63,
-      "ema200": 1379.59,
+      "ema200": 1381.11,
       "volume_ratio": 0.47,
       "patterns": []
     },
@@ -3456,7 +3457,7 @@
       "risk_reward": 1.33,
       "ema20": 1549.26,
       "ema50": 1566.1,
-      "ema200": 1600.28,
+      "ema200": 1601.22,
       "volume_ratio": 2.46,
       "patterns": []
     },
@@ -3481,7 +3482,7 @@
       "risk_reward": 1.33,
       "ema20": 693.21,
       "ema50": 727.02,
-      "ema200": 775.61,
+      "ema200": 775.19,
       "volume_ratio": 1.43,
       "patterns": []
     },
@@ -3505,7 +3506,7 @@
       "risk_reward": 1.33,
       "ema20": 1717.37,
       "ema50": 1940.98,
-      "ema200": 2489.68,
+      "ema200": 2492.67,
       "volume_ratio": 0.6,
       "patterns": []
     },
@@ -3532,7 +3533,7 @@
       "risk_reward": 1.33,
       "ema20": 2526.06,
       "ema50": 2504.63,
-      "ema200": 2600.88,
+      "ema200": 2601.74,
       "volume_ratio": 1.82,
       "patterns": []
     },
@@ -3560,7 +3561,7 @@
       "risk_reward": 1.33,
       "ema20": 451.98,
       "ema50": 462.41,
-      "ema200": 458.49,
+      "ema200": 458.45,
       "volume_ratio": 1.9,
       "patterns": [
         "Three White Soldiers"
@@ -3587,8 +3588,8 @@
       "target2": 5461.24,
       "risk_reward": 1.33,
       "ema20": 4775.97,
-      "ema50": 4639.54,
-      "ema200": 4183.48,
+      "ema50": 4639.53,
+      "ema200": 4182.18,
       "volume_ratio": 0.78,
       "patterns": []
     },
@@ -3614,7 +3615,7 @@
       "risk_reward": 1.33,
       "ema20": 5156.35,
       "ema50": 5476.71,
-      "ema200": 6016.21,
+      "ema200": 6014.72,
       "volume_ratio": 1.31,
       "patterns": []
     },
@@ -3641,8 +3642,8 @@
       "risk_reward": 1.33,
       "ema20": 5546.49,
       "ema50": 5371.54,
-      "ema200": 5001.2,
-      "volume_ratio": 2.61,
+      "ema200": 5007.76,
+      "volume_ratio": 2.62,
       "patterns": []
     },
     {
@@ -3668,7 +3669,7 @@
       "risk_reward": 1.33,
       "ema20": 1865.55,
       "ema50": 1936.8,
-      "ema200": 1822.98,
+      "ema200": 1822.48,
       "volume_ratio": 0.4,
       "patterns": [
         "Doji"
@@ -3694,8 +3695,8 @@
       "risk_reward": 1.33,
       "ema20": 139.82,
       "ema50": 149.11,
-      "ema200": 159.76,
-      "volume_ratio": 0.7,
+      "ema200": 159.68,
+      "volume_ratio": 0.71,
       "patterns": []
     },
     {
@@ -3719,7 +3720,7 @@
       "risk_reward": 1.33,
       "ema20": 156.12,
       "ema50": 156.71,
-      "ema200": 160.78,
+      "ema200": 160.57,
       "volume_ratio": 0.6,
       "patterns": []
     },
@@ -3745,7 +3746,7 @@
       "risk_reward": 1.33,
       "ema20": 2249.6,
       "ema50": 2318.33,
-      "ema200": 2585.36,
+      "ema200": 2582.22,
       "volume_ratio": 0.31,
       "patterns": []
     },
@@ -3770,7 +3771,7 @@
       "risk_reward": 1.33,
       "ema20": 1773.08,
       "ema50": 1815.18,
-      "ema200": 1839.72,
+      "ema200": 1838.66,
       "volume_ratio": 0.94,
       "patterns": []
     },
@@ -3795,7 +3796,7 @@
       "risk_reward": 1.33,
       "ema20": 2547.66,
       "ema50": 2546.98,
-      "ema200": 2594.65,
+      "ema200": 2593.21,
       "volume_ratio": 0.79,
       "patterns": []
     },
@@ -3822,7 +3823,7 @@
       "risk_reward": 1.33,
       "ema20": 903.27,
       "ema50": 863.33,
-      "ema200": 724.22,
+      "ema200": 724.9,
       "volume_ratio": 1.09,
       "patterns": [
         "Bullish Marubozu",
@@ -3851,7 +3852,7 @@
       "risk_reward": 1.33,
       "ema20": 1340.66,
       "ema50": 1268.06,
-      "ema200": 1203.95,
+      "ema200": 1204.37,
       "volume_ratio": 2.17,
       "patterns": []
     },
@@ -3877,7 +3878,7 @@
       "risk_reward": 1.33,
       "ema20": 3661.33,
       "ema50": 3707.73,
-      "ema200": 3877.99,
+      "ema200": 3878.39,
       "volume_ratio": 0.68,
       "patterns": []
     },
@@ -3902,7 +3903,7 @@
       "risk_reward": 1.33,
       "ema20": 1438.38,
       "ema50": 1456.18,
-      "ema200": 1559.92,
+      "ema200": 1555.86,
       "volume_ratio": 0.65,
       "patterns": []
     },
@@ -3928,7 +3929,7 @@
       "risk_reward": 1.33,
       "ema20": 2810.78,
       "ema50": 3080.28,
-      "ema200": 3521.38,
+      "ema200": 3519.62,
       "volume_ratio": 7.66,
       "patterns": []
     },
@@ -3945,15 +3946,15 @@
       "rsi": 55.9,
       "macd": -28.728,
       "atr": 78.19,
-      "beta": 0.57,
+      "beta": 0.56,
       "entry": 1841.5,
       "stop_loss": 1724.22,
       "target1": 1997.87,
       "target2": 2076.06,
       "risk_reward": 1.33,
       "ema20": 1753.89,
-      "ema50": 1860.1,
-      "ema200": 1825.76,
+      "ema50": 1860.11,
+      "ema200": 1832.63,
       "volume_ratio": 0.9,
       "patterns": []
     },
@@ -3979,8 +3980,8 @@
       "target2": 616.58,
       "risk_reward": 1.33,
       "ema20": 559.35,
-      "ema50": 566.08,
-      "ema200": 560.04,
+      "ema50": 566.07,
+      "ema200": 558.77,
       "volume_ratio": 0.25,
       "patterns": [
         "Inverted Hammer",
@@ -4006,8 +4007,8 @@
       "target2": 3547.87,
       "risk_reward": 1.33,
       "ema20": 3349.63,
-      "ema50": 3554.12,
-      "ema200": 3927.22,
+      "ema50": 3554.11,
+      "ema200": 3922.79,
       "volume_ratio": 0.43,
       "patterns": []
     },
@@ -4031,7 +4032,7 @@
       "risk_reward": 1.33,
       "ema20": 5215.05,
       "ema50": 5345.02,
-      "ema200": 5621.65,
+      "ema200": 5622.33,
       "volume_ratio": 0.38,
       "patterns": []
     },
@@ -4055,8 +4056,8 @@
       "target2": 1856.53,
       "risk_reward": 1.33,
       "ema20": 1840.18,
-      "ema50": 1987.55,
-      "ema200": 1983.63,
+      "ema50": 1987.56,
+      "ema200": 1985.41,
       "volume_ratio": 0.53,
       "patterns": []
     },
@@ -4082,7 +4083,7 @@
       "risk_reward": 1.33,
       "ema20": 246.13,
       "ema50": 257.0,
-      "ema200": 244.31,
+      "ema200": 244.22,
       "volume_ratio": 0.32,
       "patterns": [
         "Doji"
@@ -4109,7 +4110,7 @@
       "risk_reward": 1.33,
       "ema20": 2303.1,
       "ema50": 2335.09,
-      "ema200": 1847.77,
+      "ema200": 1847.29,
       "volume_ratio": 0.49,
       "patterns": []
     },
@@ -4134,7 +4135,7 @@
       "risk_reward": 1.33,
       "ema20": 2345.67,
       "ema50": 2429.38,
-      "ema200": 2467.55,
+      "ema200": 2468.31,
       "volume_ratio": 0.41,
       "patterns": []
     },
@@ -4158,7 +4159,7 @@
       "risk_reward": 1.33,
       "ema20": 505.92,
       "ema50": 553.58,
-      "ema200": 585.66,
+      "ema200": 586.71,
       "volume_ratio": 0.32,
       "patterns": []
     },
@@ -4183,7 +4184,7 @@
       "risk_reward": 1.33,
       "ema20": 1596.93,
       "ema50": 1659.56,
-      "ema200": 1712.45,
+      "ema200": 1711.96,
       "volume_ratio": 0.45,
       "patterns": [
         "Doji"
@@ -4209,7 +4210,7 @@
       "risk_reward": 1.33,
       "ema20": 3852.41,
       "ema50": 4141.83,
-      "ema200": 4579.04,
+      "ema200": 4581.04,
       "volume_ratio": 0.84,
       "patterns": []
     },
@@ -4227,7 +4228,7 @@
       "rsi": 48.9,
       "macd": -12.631,
       "atr": 54.06,
-      "beta": 0.8,
+      "beta": 0.81,
       "entry": 1208.4,
       "stop_loss": 1127.31,
       "target1": 1316.52,
@@ -4235,7 +4236,7 @@
       "risk_reward": 1.33,
       "ema20": 1206.91,
       "ema50": 1232.55,
-      "ema200": 1113.15,
+      "ema200": 1113.05,
       "volume_ratio": 0.67,
       "patterns": []
     },
@@ -4260,7 +4261,7 @@
       "risk_reward": 1.33,
       "ema20": 1136.24,
       "ema50": 1127.42,
-      "ema200": 1199.58,
+      "ema200": 1200.67,
       "volume_ratio": 0.71,
       "patterns": [
         "Morning Star"
@@ -4288,7 +4289,7 @@
       "risk_reward": 1.33,
       "ema20": 210.67,
       "ema50": 214.43,
-      "ema200": 235.76,
+      "ema200": 236.01,
       "volume_ratio": 5.44,
       "patterns": []
     },
@@ -4314,7 +4315,7 @@
       "risk_reward": 1.33,
       "ema20": 298.25,
       "ema50": 298.96,
-      "ema200": 310.74,
+      "ema200": 310.62,
       "volume_ratio": 0.78,
       "patterns": [
         "Inverted Hammer"
@@ -4343,7 +4344,7 @@
       "risk_reward": 1.33,
       "ema20": 1161.3,
       "ema50": 1136.02,
-      "ema200": 1225.29,
+      "ema200": 1224.74,
       "volume_ratio": 1.44,
       "patterns": [
         "Three White Soldiers"
@@ -4372,7 +4373,7 @@
       "risk_reward": 1.33,
       "ema20": 1697.84,
       "ema50": 1634.1,
-      "ema200": 1641.8,
+      "ema200": 1641.62,
       "volume_ratio": 1.65,
       "patterns": []
     },
@@ -4396,8 +4397,8 @@
       "target2": 882.79,
       "risk_reward": 1.33,
       "ema20": 813.34,
-      "ema50": 816.11,
-      "ema200": 834.29,
+      "ema50": 816.1,
+      "ema200": 834.01,
       "volume_ratio": 0.4,
       "patterns": [
         "Inverted Hammer"
@@ -4425,7 +4426,7 @@
       "risk_reward": 1.33,
       "ema20": 190.68,
       "ema50": 186.62,
-      "ema200": 180.55,
+      "ema200": 180.38,
       "volume_ratio": 0.73,
       "patterns": []
     },
@@ -4444,15 +4445,15 @@
       "rsi": 56.3,
       "macd": 189.342,
       "atr": 433.65,
-      "beta": 1.26,
+      "beta": 1.27,
       "entry": 13200.0,
       "stop_loss": 12549.53,
       "target1": 14067.3,
       "target2": 14500.95,
       "risk_reward": 1.33,
       "ema20": 12902.05,
-      "ema50": 12846.54,
-      "ema200": 12761.83,
+      "ema50": 12846.52,
+      "ema200": 12735.28,
       "volume_ratio": 0.77,
       "patterns": [
         "Doji"
@@ -4472,15 +4473,15 @@
       "rsi": 55.1,
       "macd": 92.618,
       "atr": 236.01,
-      "beta": 1.18,
+      "beta": 1.19,
       "entry": 6771.0,
       "stop_loss": 6416.99,
       "target1": 7243.01,
       "target2": 7479.02,
       "risk_reward": 1.33,
       "ema20": 6628.94,
-      "ema50": 6662.03,
-      "ema200": 7017.17,
+      "ema50": 6662.01,
+      "ema200": 6993.55,
       "volume_ratio": 0.56,
       "patterns": [
         "Doji"
@@ -4508,7 +4509,7 @@
       "risk_reward": 1.33,
       "ema20": 648.05,
       "ema50": 608.44,
-      "ema200": 528.65,
+      "ema200": 528.66,
       "volume_ratio": 0.6,
       "patterns": []
     },
@@ -4532,8 +4533,8 @@
       "target2": 34495.31,
       "risk_reward": 1.33,
       "ema20": 32148.78,
-      "ema50": 33772.48,
-      "ema200": 35685.62,
+      "ema50": 33772.49,
+      "ema200": 35708.08,
       "volume_ratio": 0.27,
       "patterns": [
         "Doji"
@@ -4559,8 +4560,8 @@
       "target2": 300.69,
       "risk_reward": 1.33,
       "ema20": 276.7,
-      "ema50": 291.27,
-      "ema200": 329.38,
+      "ema50": 291.28,
+      "ema200": 329.55,
       "volume_ratio": 0.7,
       "patterns": []
     },
@@ -4577,7 +4578,7 @@
       "rsi": 37.0,
       "macd": -4.904,
       "atr": 14.37,
-      "beta": 0.95,
+      "beta": 0.96,
       "entry": 609.85,
       "stop_loss": 588.3,
       "target1": 638.58,
@@ -4585,7 +4586,7 @@
       "risk_reward": 1.33,
       "ema20": 628.16,
       "ema50": 635.62,
-      "ema200": 689.55,
+      "ema200": 688.15,
       "volume_ratio": 1.04,
       "patterns": []
     },
@@ -4609,7 +4610,7 @@
       "risk_reward": 1.33,
       "ema20": 829.18,
       "ema50": 854.04,
-      "ema200": 948.03,
+      "ema200": 946.69,
       "volume_ratio": 0.54,
       "patterns": []
     },
@@ -4625,7 +4626,7 @@
       "rsi": 43.3,
       "macd": -0.857,
       "atr": 1.61,
-      "beta": 1.37,
+      "beta": 1.38,
       "entry": 38.44,
       "stop_loss": 36.03,
       "target1": 41.66,
@@ -4633,7 +4634,7 @@
       "risk_reward": 1.34,
       "ema20": 39.25,
       "ema50": 42.31,
-      "ema200": 54.2,
+      "ema200": 54.17,
       "volume_ratio": 0.23,
       "patterns": []
     },
@@ -4659,7 +4660,7 @@
       "risk_reward": 1.33,
       "ema20": 476.04,
       "ema50": 487.0,
-      "ema200": 484.13,
+      "ema200": 484.09,
       "volume_ratio": 0.45,
       "patterns": []
     },
@@ -4677,7 +4678,7 @@
       "rsi": 69.6,
       "macd": 52.454,
       "atr": 61.6,
-      "beta": 1.13,
+      "beta": 1.14,
       "entry": 1313.9,
       "stop_loss": 1221.51,
       "target1": 1437.09,
@@ -4685,7 +4686,7 @@
       "risk_reward": 1.33,
       "ema20": 1217.91,
       "ema50": 1121.51,
-      "ema200": 800.4,
+      "ema200": 800.26,
       "volume_ratio": 0.92,
       "patterns": []
     },
@@ -4711,7 +4712,7 @@
       "risk_reward": 1.33,
       "ema20": 512.54,
       "ema50": 516.2,
-      "ema200": 479.57,
+      "ema200": 479.19,
       "volume_ratio": 1.04,
       "patterns": []
     },
@@ -4737,7 +4738,7 @@
       "risk_reward": 1.33,
       "ema20": 1206.96,
       "ema50": 1162.46,
-      "ema200": 1092.89,
+      "ema200": 1093.37,
       "volume_ratio": 0.83,
       "patterns": []
     },
@@ -4762,7 +4763,7 @@
       "risk_reward": 1.33,
       "ema20": 1856.81,
       "ema50": 1800.86,
-      "ema200": 1833.87,
+      "ema200": 1834.88,
       "volume_ratio": 0.73,
       "patterns": []
     },
@@ -4788,7 +4789,7 @@
       "risk_reward": 1.33,
       "ema20": 1701.85,
       "ema50": 1612.38,
-      "ema200": 1545.11,
+      "ema200": 1546.57,
       "volume_ratio": 0.31,
       "patterns": []
     },
@@ -4814,7 +4815,7 @@
       "risk_reward": 1.33,
       "ema20": 1847.27,
       "ema50": 1794.9,
-      "ema200": 1735.38,
+      "ema200": 1737.35,
       "volume_ratio": 0.93,
       "patterns": []
     },
@@ -4840,7 +4841,7 @@
       "risk_reward": 1.33,
       "ema20": 588.21,
       "ema50": 580.46,
-      "ema200": 580.58,
+      "ema200": 580.96,
       "volume_ratio": 0.76,
       "patterns": []
     },
@@ -4866,7 +4867,7 @@
       "risk_reward": 1.33,
       "ema20": 1281.3,
       "ema50": 1256.06,
-      "ema200": 1321.4,
+      "ema200": 1322.32,
       "volume_ratio": 0.31,
       "patterns": []
     },
@@ -4892,7 +4893,7 @@
       "risk_reward": 1.33,
       "ema20": 2204.6,
       "ema50": 2092.75,
-      "ema200": 1923.21,
+      "ema200": 1924.33,
       "volume_ratio": 1.28,
       "patterns": [
         "Hammer"
@@ -4920,7 +4921,7 @@
       "risk_reward": 1.33,
       "ema20": 316.8,
       "ema50": 302.95,
-      "ema200": 318.28,
+      "ema200": 317.8,
       "volume_ratio": 1.02,
       "patterns": []
     },
@@ -4946,7 +4947,7 @@
       "risk_reward": 1.33,
       "ema20": 356.6,
       "ema50": 348.92,
-      "ema200": 323.11,
+      "ema200": 323.14,
       "volume_ratio": 1.38,
       "patterns": []
     },
@@ -4972,7 +4973,7 @@
       "risk_reward": 1.33,
       "ema20": 83.92,
       "ema50": 81.82,
-      "ema200": 79.57,
+      "ema200": 79.51,
       "volume_ratio": 0.81,
       "patterns": []
     },
@@ -4999,7 +5000,7 @@
       "risk_reward": 1.33,
       "ema20": 387.15,
       "ema50": 385.17,
-      "ema200": 363.61,
+      "ema200": 363.12,
       "volume_ratio": 0.88,
       "patterns": []
     },
@@ -5024,7 +5025,7 @@
       "risk_reward": 1.33,
       "ema20": 167.57,
       "ema50": 168.35,
-      "ema200": 171.34,
+      "ema200": 171.28,
       "volume_ratio": 0.46,
       "patterns": []
     },
@@ -5049,7 +5050,7 @@
       "risk_reward": 1.33,
       "ema20": 971.84,
       "ema50": 977.67,
-      "ema200": 994.28,
+      "ema200": 994.29,
       "volume_ratio": 0.7,
       "patterns": []
     },
@@ -5075,7 +5076,7 @@
       "risk_reward": 1.33,
       "ema20": 231.86,
       "ema50": 227.92,
-      "ema200": 215.9,
+      "ema200": 215.62,
       "volume_ratio": 2.01,
       "patterns": []
     },
@@ -5101,7 +5102,7 @@
       "risk_reward": 1.33,
       "ema20": 155.82,
       "ema50": 147.62,
-      "ema200": 142.91,
+      "ema200": 143.01,
       "volume_ratio": 0.78,
       "patterns": []
     },
@@ -5127,7 +5128,7 @@
       "risk_reward": 1.33,
       "ema20": 93.99,
       "ema50": 88.65,
-      "ema200": 79.42,
+      "ema200": 79.44,
       "volume_ratio": 1.19,
       "patterns": []
     },
@@ -5152,7 +5153,7 @@
       "risk_reward": 1.33,
       "ema20": 30.86,
       "ema50": 31.11,
-      "ema200": 33.05,
+      "ema200": 33.02,
       "volume_ratio": 0.59,
       "patterns": []
     },
@@ -5176,7 +5177,7 @@
       "risk_reward": 1.34,
       "ema20": 32.52,
       "ema50": 31.66,
-      "ema200": 32.5,
+      "ema200": 32.49,
       "volume_ratio": 0.88,
       "patterns": []
     },
@@ -5200,7 +5201,7 @@
       "risk_reward": 1.34,
       "ema20": 24.34,
       "ema50": 24.14,
-      "ema200": 25.43,
+      "ema200": 25.41,
       "volume_ratio": 0.59,
       "patterns": []
     },
@@ -5224,7 +5225,7 @@
       "risk_reward": 1.33,
       "ema20": 21.17,
       "ema50": 21.26,
-      "ema200": 23.14,
+      "ema200": 23.13,
       "volume_ratio": 0.27,
       "patterns": []
     },
@@ -5249,7 +5250,7 @@
       "risk_reward": 1.33,
       "ema20": 584.4,
       "ema50": 560.88,
-      "ema200": 538.54,
+      "ema200": 538.33,
       "volume_ratio": 0.67,
       "patterns": []
     },
@@ -5276,7 +5277,7 @@
       "risk_reward": 1.33,
       "ema20": 773.42,
       "ema50": 767.25,
-      "ema200": 809.42,
+      "ema200": 809.63,
       "volume_ratio": 0.39,
       "patterns": [
         "Doji"
@@ -5302,8 +5303,8 @@
       "target2": 1179.33,
       "risk_reward": 1.33,
       "ema20": 1111.44,
-      "ema50": 1161.3,
-      "ema200": 1288.93,
+      "ema50": 1161.31,
+      "ema200": 1290.33,
       "volume_ratio": 0.77,
       "patterns": []
     },
@@ -5328,7 +5329,7 @@
       "risk_reward": 1.33,
       "ema20": 1026.71,
       "ema50": 1069.13,
-      "ema200": 1111.45,
+      "ema200": 1110.96,
       "volume_ratio": 0.52,
       "patterns": []
     },
@@ -5353,7 +5354,7 @@
       "risk_reward": 1.33,
       "ema20": 1147.47,
       "ema50": 1135.48,
-      "ema200": 1058.08,
+      "ema200": 1058.43,
       "volume_ratio": 0.7,
       "patterns": []
     },
@@ -5378,7 +5379,7 @@
       "risk_reward": 1.33,
       "ema20": 282.64,
       "ema50": 298.97,
-      "ema200": 307.25,
+      "ema200": 307.13,
       "volume_ratio": 1.12,
       "patterns": []
     },
@@ -5403,7 +5404,7 @@
       "risk_reward": 1.33,
       "ema20": 4235.67,
       "ema50": 4275.94,
-      "ema200": 4493.22,
+      "ema200": 4491.32,
       "volume_ratio": 0.69,
       "patterns": []
     },
@@ -5428,7 +5429,7 @@
       "risk_reward": 1.33,
       "ema20": 285.87,
       "ema50": 299.77,
-      "ema200": 324.73,
+      "ema200": 324.02,
       "volume_ratio": 0.58,
       "patterns": []
     },
@@ -5454,7 +5455,7 @@
       "risk_reward": 1.33,
       "ema20": 572.29,
       "ema50": 580.01,
-      "ema200": 644.7,
+      "ema200": 643.67,
       "volume_ratio": 1.4,
       "patterns": []
     },
@@ -5479,7 +5480,7 @@
       "risk_reward": 1.33,
       "ema20": 1029.13,
       "ema50": 1127.45,
-      "ema200": 1280.52,
+      "ema200": 1281.62,
       "volume_ratio": 0.84,
       "patterns": []
     },
@@ -5504,7 +5505,7 @@
       "risk_reward": 1.33,
       "ema20": 58.4,
       "ema50": 60.34,
-      "ema200": 60.73,
+      "ema200": 60.74,
       "volume_ratio": 1.27,
       "patterns": []
     },
@@ -5529,7 +5530,7 @@
       "risk_reward": 1.33,
       "ema20": 55.58,
       "ema50": 60.69,
-      "ema200": 66.58,
+      "ema200": 66.53,
       "volume_ratio": 1.22,
       "patterns": []
     },
@@ -5554,8 +5555,8 @@
       "risk_reward": 1.33,
       "ema20": 452.0,
       "ema50": 457.87,
-      "ema200": 509.18,
-      "volume_ratio": 0.73,
+      "ema200": 509.12,
+      "volume_ratio": 0.74,
       "patterns": []
     },
     {
@@ -5578,7 +5579,7 @@
       "risk_reward": 1.33,
       "ema20": 190.94,
       "ema50": 195.96,
-      "ema200": 233.12,
+      "ema200": 233.19,
       "volume_ratio": 0.41,
       "patterns": []
     },
@@ -5604,7 +5605,7 @@
       "risk_reward": 1.33,
       "ema20": 427.68,
       "ema50": 440.44,
-      "ema200": 469.26,
+      "ema200": 469.78,
       "volume_ratio": 1.73,
       "patterns": []
     },
@@ -5631,7 +5632,7 @@
       "risk_reward": 1.33,
       "ema20": 1555.76,
       "ema50": 1510.81,
-      "ema200": 1396.32,
+      "ema200": 1396.24,
       "volume_ratio": 0.77,
       "patterns": [
         "Hammer"
@@ -5659,7 +5660,7 @@
       "risk_reward": 1.33,
       "ema20": 255.12,
       "ema50": 261.66,
-      "ema200": 265.56,
+      "ema200": 265.58,
       "volume_ratio": 0.42,
       "patterns": [
         "Doji"
@@ -5686,7 +5687,7 @@
       "risk_reward": 1.33,
       "ema20": 4539.86,
       "ema50": 4565.62,
-      "ema200": 4890.79,
+      "ema200": 4887.6,
       "volume_ratio": 0.47,
       "patterns": []
     },
@@ -5712,7 +5713,7 @@
       "risk_reward": 1.34,
       "ema20": 99.71,
       "ema50": 97.79,
-      "ema200": 99.35,
+      "ema200": 99.16,
       "volume_ratio": 0.33,
       "patterns": []
     },
@@ -5738,7 +5739,7 @@
       "risk_reward": 1.33,
       "ema20": 557.51,
       "ema50": 573.32,
-      "ema200": 605.21,
+      "ema200": 605.18,
       "volume_ratio": 0.49,
       "patterns": [
         "Doji"
@@ -5764,8 +5765,8 @@
       "target2": 1265.81,
       "risk_reward": 1.33,
       "ema20": 1194.25,
-      "ema50": 1219.47,
-      "ema200": 1310.65,
+      "ema50": 1219.46,
+      "ema200": 1310.44,
       "volume_ratio": 0.67,
       "patterns": []
     },
@@ -5790,7 +5791,7 @@
       "risk_reward": 1.33,
       "ema20": 127.16,
       "ema50": 131.91,
-      "ema200": 147.93,
+      "ema200": 147.97,
       "volume_ratio": 1.21,
       "patterns": []
     },
@@ -5814,7 +5815,7 @@
       "risk_reward": 1.33,
       "ema20": 234.01,
       "ema50": 242.84,
-      "ema200": 264.19,
+      "ema200": 264.01,
       "volume_ratio": 0.22,
       "patterns": []
     },
@@ -5839,7 +5840,7 @@
       "risk_reward": 1.33,
       "ema20": 55.27,
       "ema50": 56.95,
-      "ema200": 64.84,
+      "ema200": 64.79,
       "volume_ratio": 0.53,
       "patterns": []
     },
@@ -5883,15 +5884,15 @@
       "rsi": 65.0,
       "macd": 9.271,
       "atr": 7.06,
-      "beta": 1.22,
+      "beta": 1.21,
       "entry": 333.75,
       "stop_loss": 323.16,
       "target1": 347.87,
       "target2": 354.93,
       "risk_reward": 1.33,
       "ema20": 322.57,
-      "ema50": 307.17,
-      "ema200": 284.27,
+      "ema50": 307.18,
+      "ema200": 285.27,
       "volume_ratio": 0.79,
       "patterns": [
         "Hammer"
@@ -5918,7 +5919,7 @@
       "risk_reward": 1.33,
       "ema20": 147.8,
       "ema50": 146.36,
-      "ema200": 154.7,
+      "ema200": 154.79,
       "volume_ratio": 0.52,
       "patterns": []
     },
@@ -5944,7 +5945,7 @@
       "risk_reward": 1.33,
       "ema20": 1089.53,
       "ema50": 1083.18,
-      "ema200": 1087.04,
+      "ema200": 1086.66,
       "volume_ratio": 0.6,
       "patterns": []
     },
@@ -5969,7 +5970,7 @@
       "risk_reward": 1.33,
       "ema20": 1746.58,
       "ema50": 1751.51,
-      "ema200": 1883.27,
+      "ema200": 1886.28,
       "volume_ratio": 0.72,
       "patterns": []
     },
@@ -5994,7 +5995,7 @@
       "risk_reward": 1.33,
       "ema20": 397.79,
       "ema50": 389.77,
-      "ema200": 415.22,
+      "ema200": 415.4,
       "volume_ratio": 0.83,
       "patterns": []
     },
@@ -6019,7 +6020,7 @@
       "risk_reward": 1.33,
       "ema20": 905.93,
       "ema50": 867.86,
-      "ema200": 818.51,
+      "ema200": 818.85,
       "volume_ratio": 0.87,
       "patterns": []
     },
@@ -6044,7 +6045,7 @@
       "risk_reward": 1.33,
       "ema20": 410.86,
       "ema50": 396.54,
-      "ema200": 411.96,
+      "ema200": 411.6,
       "volume_ratio": 0.34,
       "patterns": []
     },
@@ -6070,7 +6071,7 @@
       "risk_reward": 1.33,
       "ema20": 1246.64,
       "ema50": 1238.54,
-      "ema200": 1349.81,
+      "ema200": 1349.14,
       "volume_ratio": 0.41,
       "patterns": [
         "Doji"
@@ -6098,7 +6099,7 @@
       "risk_reward": 1.33,
       "ema20": 4587.41,
       "ema50": 4496.57,
-      "ema200": 4022.06,
+      "ema200": 4018.21,
       "volume_ratio": 1.3,
       "patterns": []
     },
@@ -6124,7 +6125,7 @@
       "risk_reward": 1.33,
       "ema20": 3719.74,
       "ema50": 3490.58,
-      "ema200": 3018.89,
+      "ema200": 3018.6,
       "volume_ratio": 0.9,
       "patterns": []
     },
@@ -6149,7 +6150,7 @@
       "risk_reward": 1.33,
       "ema20": 1406.92,
       "ema50": 1363.33,
-      "ema200": 1346.6,
+      "ema200": 1345.4,
       "volume_ratio": 0.51,
       "patterns": []
     },
@@ -6166,7 +6167,7 @@
       "rsi": 52.2,
       "macd": 8.922,
       "atr": 22.43,
-      "beta": 1.17,
+      "beta": 1.16,
       "entry": 722.0,
       "stop_loss": 688.35,
       "target1": 766.87,
@@ -6174,7 +6175,7 @@
       "risk_reward": 1.33,
       "ema20": 719.97,
       "ema50": 713.5,
-      "ema200": 728.27,
+      "ema200": 729.9,
       "volume_ratio": 0.53,
       "patterns": []
     },
@@ -6201,7 +6202,7 @@
       "risk_reward": 1.33,
       "ema20": 942.17,
       "ema50": 917.75,
-      "ema200": 923.37,
+      "ema200": 923.71,
       "volume_ratio": 0.31,
       "patterns": [
         "Hammer"
@@ -6230,7 +6231,7 @@
       "risk_reward": 1.33,
       "ema20": 352.86,
       "ema50": 328.21,
-      "ema200": 302.02,
+      "ema200": 301.64,
       "volume_ratio": 0.75,
       "patterns": [
         "Morning Star"
@@ -6258,7 +6259,7 @@
       "risk_reward": 1.33,
       "ema20": 595.42,
       "ema50": 597.78,
-      "ema200": 571.53,
+      "ema200": 570.85,
       "volume_ratio": 0.41,
       "patterns": [
         "Inverted Hammer"
@@ -6285,7 +6286,7 @@
       "risk_reward": 1.33,
       "ema20": 1183.26,
       "ema50": 1107.51,
-      "ema200": 972.44,
+      "ema200": 971.94,
       "volume_ratio": 0.68,
       "patterns": []
     },
@@ -6311,7 +6312,7 @@
       "risk_reward": 1.33,
       "ema20": 1827.22,
       "ema50": 1796.32,
-      "ema200": 1659.93,
+      "ema200": 1659.94,
       "volume_ratio": 0.49,
       "patterns": []
     },
@@ -6336,7 +6337,7 @@
       "risk_reward": 1.33,
       "ema20": 1019.47,
       "ema50": 1043.34,
-      "ema200": 1033.55,
+      "ema200": 1034.66,
       "volume_ratio": 0.88,
       "patterns": []
     },
@@ -6361,7 +6362,7 @@
       "risk_reward": 1.33,
       "ema20": 843.33,
       "ema50": 854.62,
-      "ema200": 912.57,
+      "ema200": 913.62,
       "volume_ratio": 0.55,
       "patterns": [
         "Doji"
