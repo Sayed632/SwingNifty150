@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T22:58:40.299076+05:30",
-  "generated_at_ist": "2026-12-24 22:58 IST",
+  "generated_at": "2026-12-25T22:55:13.776271+05:30",
+  "generated_at_ist": "2026-12-25 22:55 IST",
   "universe_size": 248,
   "results_count": 243,
   "failed_count": 5,
-  "elapsed_seconds": 82.3,
+  "elapsed_seconds": 80.7,
   "results": [
     {
       "ticker": "ABB",
@@ -104,7 +104,7 @@
       "ema20": 1851.82,
       "ema50": 1845.83,
       "ema200": 1740.86,
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.83,
       "patterns": []
     },
     {
@@ -128,7 +128,7 @@
       "ema20": 192.78,
       "ema50": 196.54,
       "ema200": 194.02,
-      "volume_ratio": 1.24,
+      "volume_ratio": 1.23,
       "patterns": []
     },
     {
@@ -183,7 +183,7 @@
       "ema20": 353.13,
       "ema50": 367.12,
       "ema200": 412.38,
-      "volume_ratio": 1.51,
+      "volume_ratio": 1.5,
       "patterns": []
     },
     {
@@ -209,7 +209,7 @@
       "ema20": 9362.73,
       "ema50": 9023.25,
       "ema200": 8447.46,
-      "volume_ratio": 0.8,
+      "volume_ratio": 0.78,
       "patterns": [
         "Inverted Hammer"
       ]
@@ -262,7 +262,7 @@
       "ema20": 1407.44,
       "ema50": 1363.56,
       "ema200": 1300.85,
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.72,
       "patterns": []
     },
     {
@@ -361,7 +361,7 @@
       "ema20": 1080.81,
       "ema50": 1061.43,
       "ema200": 1017.59,
-      "volume_ratio": 0.52,
+      "volume_ratio": 0.51,
       "patterns": []
     },
     {
@@ -386,7 +386,7 @@
       "ema20": 288.47,
       "ema50": 273.87,
       "ema200": 262.7,
-      "volume_ratio": 0.29,
+      "volume_ratio": 0.28,
       "patterns": []
     },
     {
@@ -413,7 +413,7 @@
       "ema20": 417.16,
       "ema50": 407.38,
       "ema200": 405.83,
-      "volume_ratio": 1.45,
+      "volume_ratio": 1.44,
       "patterns": []
     },
     {
@@ -438,7 +438,7 @@
       "ema20": 2021.49,
       "ema50": 2007.6,
       "ema200": 1949.16,
-      "volume_ratio": 1.05,
+      "volume_ratio": 1.03,
       "patterns": []
     },
     {
@@ -465,7 +465,7 @@
       "ema20": 2817.22,
       "ema50": 2633.61,
       "ema200": 2259.19,
-      "volume_ratio": 3.33,
+      "volume_ratio": 3.32,
       "patterns": []
     },
     {
@@ -490,7 +490,7 @@
       "ema20": 297.92,
       "ema50": 300.27,
       "ema200": 311.25,
-      "volume_ratio": 0.68,
+      "volume_ratio": 0.67,
       "patterns": []
     },
     {
@@ -515,7 +515,7 @@
       "ema20": 4852.13,
       "ema50": 4878.48,
       "ema200": 5168.15,
-      "volume_ratio": 0.37,
+      "volume_ratio": 0.36,
       "patterns": []
     },
     {
@@ -567,7 +567,7 @@
       "ema20": 1269.54,
       "ema50": 1223.89,
       "ema200": 1116.39,
-      "volume_ratio": 0.22,
+      "volume_ratio": 0.21,
       "patterns": []
     },
     {
@@ -668,7 +668,7 @@
       "ema20": 1501.09,
       "ema50": 1452.97,
       "ema200": 1410.43,
-      "volume_ratio": 0.94,
+      "volume_ratio": 0.93,
       "patterns": []
     },
     {
@@ -693,7 +693,7 @@
       "ema20": 387.66,
       "ema50": 392.0,
       "ema200": 400.89,
-      "volume_ratio": 0.53,
+      "volume_ratio": 0.52,
       "patterns": []
     },
     {
@@ -744,7 +744,7 @@
       "ema20": 12477.41,
       "ema50": 11499.14,
       "ema200": 9067.28,
-      "volume_ratio": 0.73,
+      "volume_ratio": 0.72,
       "patterns": [
         "Bullish Engulfing"
       ]
@@ -772,7 +772,7 @@
       "ema20": 788.42,
       "ema50": 758.24,
       "ema200": 686.36,
-      "volume_ratio": 0.44,
+      "volume_ratio": 0.43,
       "patterns": []
     },
     {
@@ -848,7 +848,7 @@
       "ema20": 8241.73,
       "ema50": 7963.98,
       "ema200": 7582.6,
-      "volume_ratio": 0.41,
+      "volume_ratio": 0.4,
       "patterns": []
     },
     {
@@ -874,7 +874,7 @@
       "ema20": 184.64,
       "ema50": 180.61,
       "ema200": 169.85,
-      "volume_ratio": 0.3,
+      "volume_ratio": 0.28,
       "patterns": []
     },
     {
@@ -899,7 +899,7 @@
       "ema20": 890.14,
       "ema50": 891.34,
       "ema200": 962.5,
-      "volume_ratio": 0.56,
+      "volume_ratio": 0.55,
       "patterns": []
     },
     {
@@ -925,7 +925,7 @@
       "ema20": 3112.88,
       "ema50": 3101.25,
       "ema200": 3045.53,
-      "volume_ratio": 1.21,
+      "volume_ratio": 1.19,
       "patterns": []
     },
     {
@@ -951,7 +951,7 @@
       "ema20": 5466.95,
       "ema50": 5210.84,
       "ema200": 4771.54,
-      "volume_ratio": 0.54,
+      "volume_ratio": 0.53,
       "patterns": []
     },
     {
@@ -977,7 +977,7 @@
       "ema20": 1451.77,
       "ema50": 1413.06,
       "ema200": 1355.06,
-      "volume_ratio": 0.45,
+      "volume_ratio": 0.44,
       "patterns": []
     },
     {
@@ -1028,7 +1028,7 @@
       "ema20": 858.09,
       "ema50": 819.1,
       "ema200": 800.22,
-      "volume_ratio": 0.64,
+      "volume_ratio": 0.62,
       "patterns": []
     },
     {
@@ -1052,7 +1052,7 @@
       "ema20": 588.8,
       "ema50": 575.96,
       "ema200": 591.3,
-      "volume_ratio": 0.35,
+      "volume_ratio": 0.33,
       "patterns": []
     },
     {
@@ -1077,7 +1077,7 @@
       "ema20": 919.7,
       "ema50": 926.07,
       "ema200": 948.76,
-      "volume_ratio": 0.57,
+      "volume_ratio": 0.55,
       "patterns": [
         "Bullish Engulfing"
       ]
@@ -1105,7 +1105,7 @@
       "ema20": 2152.98,
       "ema50": 2080.26,
       "ema200": 2076.5,
-      "volume_ratio": 0.59,
+      "volume_ratio": 0.57,
       "patterns": []
     },
     {
@@ -1158,7 +1158,7 @@
       "ema20": 1631.53,
       "ema50": 1568.6,
       "ema200": 1437.27,
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.69,
       "patterns": [
         "Doji"
       ]
@@ -1215,7 +1215,7 @@
       "ema20": 5554.87,
       "ema50": 5411.77,
       "ema200": 5101.55,
-      "volume_ratio": 1.63,
+      "volume_ratio": 1.62,
       "patterns": []
     },
     {
@@ -1240,7 +1240,7 @@
       "ema20": 1140.36,
       "ema50": 1131.72,
       "ema200": 1170.29,
-      "volume_ratio": 0.58,
+      "volume_ratio": 0.56,
       "patterns": []
     },
     {
@@ -1294,7 +1294,7 @@
       "ema20": 300.1,
       "ema50": 291.61,
       "ema200": 294.33,
-      "volume_ratio": 1.0,
+      "volume_ratio": 0.98,
       "patterns": []
     },
     {
@@ -1320,7 +1320,7 @@
       "ema20": 1107.09,
       "ema50": 1109.19,
       "ema200": 1108.41,
-      "volume_ratio": 0.8,
+      "volume_ratio": 0.78,
       "patterns": [
         "Hammer"
       ]
@@ -1348,7 +1348,7 @@
       "ema20": 1315.36,
       "ema50": 1305.11,
       "ema200": 1258.67,
-      "volume_ratio": 0.56,
+      "volume_ratio": 0.54,
       "patterns": [
         "Piercing Line"
       ]
@@ -1376,7 +1376,7 @@
       "ema20": 512.43,
       "ema50": 490.46,
       "ema200": 439.18,
-      "volume_ratio": 0.6,
+      "volume_ratio": 0.58,
       "patterns": []
     },
     {
@@ -1402,7 +1402,7 @@
       "ema20": 4204.94,
       "ema50": 4098.52,
       "ema200": 3990.11,
-      "volume_ratio": 0.6,
+      "volume_ratio": 0.58,
       "patterns": []
     },
     {
@@ -1427,7 +1427,7 @@
       "ema20": 4273.07,
       "ema50": 4266.19,
       "ema200": 4444.64,
-      "volume_ratio": 0.99,
+      "volume_ratio": 0.98,
       "patterns": []
     },
     {
@@ -1453,7 +1453,7 @@
       "ema20": 3440.6,
       "ema50": 3325.75,
       "ema200": 3252.09,
-      "volume_ratio": 0.89,
+      "volume_ratio": 0.87,
       "patterns": []
     },
     {
@@ -1478,7 +1478,7 @@
       "ema20": 13479.26,
       "ema50": 13129.05,
       "ema200": 13398.31,
-      "volume_ratio": 0.72,
+      "volume_ratio": 0.71,
       "patterns": []
     },
     {
@@ -1504,7 +1504,7 @@
       "ema20": 1087.72,
       "ema50": 1037.83,
       "ema200": 1021.33,
-      "volume_ratio": 1.1,
+      "volume_ratio": 1.08,
       "patterns": [
         "Inverted Hammer"
       ]
@@ -1532,7 +1532,7 @@
       "ema20": 165.93,
       "ema50": 164.09,
       "ema200": 150.88,
-      "volume_ratio": 0.23,
+      "volume_ratio": 0.22,
       "patterns": []
     },
     {
@@ -1584,7 +1584,7 @@
       "ema20": 1297.99,
       "ema50": 1302.4,
       "ema200": 1333.45,
-      "volume_ratio": 1.07,
+      "volume_ratio": 1.04,
       "patterns": []
     },
     {
@@ -1609,7 +1609,7 @@
       "ema20": 319.6,
       "ema50": 319.97,
       "ema200": 330.9,
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.82,
       "patterns": []
     },
     {
@@ -1635,7 +1635,7 @@
       "ema20": 219.31,
       "ema50": 221.34,
       "ema200": 230.6,
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.59,
       "patterns": [
         "Hammer"
       ]
@@ -1687,7 +1687,7 @@
       "ema20": 1592.41,
       "ema50": 1572.46,
       "ema200": 1532.04,
-      "volume_ratio": 0.25,
+      "volume_ratio": 0.24,
       "patterns": []
     },
     {
@@ -1767,7 +1767,7 @@
       "ema20": 265.97,
       "ema50": 263.63,
       "ema200": 268.56,
-      "volume_ratio": 0.51,
+      "volume_ratio": 0.49,
       "patterns": [
         "Doji"
       ]
@@ -1795,7 +1795,7 @@
       "ema20": 31125.71,
       "ema50": 30818.87,
       "ema200": 29610.57,
-      "volume_ratio": 0.64,
+      "volume_ratio": 0.63,
       "patterns": []
     },
     {
@@ -1820,7 +1820,7 @@
       "ema20": 1277.23,
       "ema50": 1285.49,
       "ema200": 1321.2,
-      "volume_ratio": 0.59,
+      "volume_ratio": 0.58,
       "patterns": []
     },
     {
@@ -1846,7 +1846,7 @@
       "ema20": 1789.38,
       "ema50": 1778.39,
       "ema200": 1815.89,
-      "volume_ratio": 0.53,
+      "volume_ratio": 0.51,
       "patterns": [
         "Doji"
       ]
@@ -1875,7 +1875,7 @@
       "ema20": 1102.43,
       "ema50": 1077.34,
       "ema200": 1035.36,
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.6,
       "patterns": [
         "Three White Soldiers",
         "Doji"
@@ -1905,7 +1905,7 @@
       "ema20": 3707.09,
       "ema50": 3674.95,
       "ema200": 3595.07,
-      "volume_ratio": 0.56,
+      "volume_ratio": 0.55,
       "patterns": []
     },
     {
@@ -1982,7 +1982,7 @@
       "ema20": 2027.95,
       "ema50": 1941.49,
       "ema200": 1856.19,
-      "volume_ratio": 0.43,
+      "volume_ratio": 0.42,
       "patterns": []
     },
     {
@@ -2008,7 +2008,7 @@
       "ema20": 1138.79,
       "ema50": 1104.36,
       "ema200": 1091.46,
-      "volume_ratio": 0.34,
+      "volume_ratio": 0.33,
       "patterns": []
     },
     {
@@ -2033,7 +2033,7 @@
       "ema20": 258.62,
       "ema50": 269.25,
       "ema200": 307.94,
-      "volume_ratio": 0.67,
+      "volume_ratio": 0.66,
       "patterns": []
     },
     {
@@ -2058,7 +2058,7 @@
       "ema20": 326.28,
       "ema50": 336.37,
       "ema200": 362.47,
-      "volume_ratio": 0.75,
+      "volume_ratio": 0.74,
       "patterns": []
     },
     {
@@ -2083,7 +2083,7 @@
       "ema20": 163.14,
       "ema50": 169.19,
       "ema200": 180.08,
-      "volume_ratio": 0.58,
+      "volume_ratio": 0.56,
       "patterns": []
     },
     {
@@ -2109,7 +2109,7 @@
       "ema20": 2543.26,
       "ema50": 2482.84,
       "ema200": 2459.08,
-      "volume_ratio": 0.59,
+      "volume_ratio": 0.58,
       "patterns": []
     },
     {
@@ -2135,7 +2135,7 @@
       "ema20": 930.35,
       "ema50": 898.65,
       "ema200": 814.54,
-      "volume_ratio": 0.81,
+      "volume_ratio": 0.8,
       "patterns": []
     },
     {
@@ -2162,7 +2162,7 @@
       "ema20": 4743.09,
       "ema50": 4715.64,
       "ema200": 4556.27,
-      "volume_ratio": 0.33,
+      "volume_ratio": 0.31,
       "patterns": []
     },
     {
@@ -2187,7 +2187,7 @@
       "ema20": 5054.13,
       "ema50": 4931.3,
       "ema200": 4659.37,
-      "volume_ratio": 0.56,
+      "volume_ratio": 0.54,
       "patterns": []
     },
     {
@@ -2212,7 +2212,7 @@
       "ema20": 3224.68,
       "ema50": 3146.55,
       "ema200": 3083.52,
-      "volume_ratio": 0.47,
+      "volume_ratio": 0.46,
       "patterns": []
     },
     {
@@ -2238,7 +2238,7 @@
       "ema20": 4354.11,
       "ema50": 4324.65,
       "ema200": 4039.5,
-      "volume_ratio": 0.3,
+      "volume_ratio": 0.28,
       "patterns": []
     },
     {
@@ -2264,7 +2264,7 @@
       "ema20": 12072.52,
       "ema50": 11936.13,
       "ema200": 11613.83,
-      "volume_ratio": 0.7,
+      "volume_ratio": 0.68,
       "patterns": []
     },
     {
@@ -2343,7 +2343,7 @@
       "ema20": 232.59,
       "ema50": 241.56,
       "ema200": 330.55,
-      "volume_ratio": 0.48,
+      "volume_ratio": 0.47,
       "patterns": []
     },
     {
@@ -2368,7 +2368,7 @@
       "ema20": 191.05,
       "ema50": 188.89,
       "ema200": 193.22,
-      "volume_ratio": 0.54,
+      "volume_ratio": 0.53,
       "patterns": []
     },
     {
@@ -2418,7 +2418,7 @@
       "ema20": 78.43,
       "ema50": 79.39,
       "ema200": 88.13,
-      "volume_ratio": 1.49,
+      "volume_ratio": 1.48,
       "patterns": []
     },
     {
@@ -2443,7 +2443,7 @@
       "ema20": 394.69,
       "ema50": 372.01,
       "ema200": 321.07,
-      "volume_ratio": 0.49,
+      "volume_ratio": 0.48,
       "patterns": []
     },
     {
@@ -2468,7 +2468,7 @@
       "ema20": 211.79,
       "ema50": 217.26,
       "ema200": 235.49,
-      "volume_ratio": 0.77,
+      "volume_ratio": 0.76,
       "patterns": []
     },
     {
@@ -2493,7 +2493,7 @@
       "ema20": 1926.57,
       "ema50": 1983.21,
       "ema200": 2038.76,
-      "volume_ratio": 0.39,
+      "volume_ratio": 0.38,
       "patterns": []
     },
     {
@@ -2518,7 +2518,7 @@
       "ema20": 3325.81,
       "ema50": 3221.16,
       "ema200": 3132.56,
-      "volume_ratio": 0.2,
+      "volume_ratio": 0.19,
       "patterns": []
     },
     {
@@ -2592,7 +2592,7 @@
       "ema20": 368.79,
       "ema50": 379.2,
       "ema200": 349.85,
-      "volume_ratio": 0.51,
+      "volume_ratio": 0.52,
       "patterns": []
     },
     {
@@ -2618,7 +2618,7 @@
       "ema20": 6248.72,
       "ema50": 6085.06,
       "ema200": 5710.85,
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.7,
       "patterns": []
     },
     {
@@ -2668,7 +2668,7 @@
       "ema20": 2122.38,
       "ema50": 2087.73,
       "ema200": 2148.32,
-      "volume_ratio": 1.05,
+      "volume_ratio": 1.04,
       "patterns": []
     },
     {
@@ -2880,7 +2880,7 @@
       "ema20": 2697.73,
       "ema50": 2476.56,
       "ema200": 1888.02,
-      "volume_ratio": 0.85,
+      "volume_ratio": 0.84,
       "patterns": [
         "Three White Soldiers"
       ]
@@ -2935,7 +2935,7 @@
       "ema20": 873.28,
       "ema50": 846.71,
       "ema200": 871.18,
-      "volume_ratio": 1.09,
+      "volume_ratio": 1.08,
       "patterns": [
         "Doji"
       ]
@@ -3016,7 +3016,7 @@
       "ema20": 895.14,
       "ema50": 862.37,
       "ema200": 769.86,
-      "volume_ratio": 0.72,
+      "volume_ratio": 0.7,
       "patterns": [
         "Doji"
       ]
@@ -3095,7 +3095,7 @@
       "ema20": 602.91,
       "ema50": 606.89,
       "ema200": 559.65,
-      "volume_ratio": 1.53,
+      "volume_ratio": 14.76,
       "patterns": []
     },
     {
@@ -3145,7 +3145,7 @@
       "ema20": 1230.27,
       "ema50": 1223.63,
       "ema200": 1200.22,
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.73,
       "patterns": []
     },
     {
@@ -3224,7 +3224,7 @@
       "ema20": 372.24,
       "ema50": 360.34,
       "ema200": 322.45,
-      "volume_ratio": 0.54,
+      "volume_ratio": 0.53,
       "patterns": []
     },
     {
@@ -3301,7 +3301,7 @@
       "ema20": 441.35,
       "ema50": 432.4,
       "ema200": 393.01,
-      "volume_ratio": 0.96,
+      "volume_ratio": 0.95,
       "patterns": []
     },
     {
@@ -3480,7 +3480,7 @@
       "ema20": 2582.92,
       "ema50": 2554.53,
       "ema200": 2624.76,
-      "volume_ratio": 0.83,
+      "volume_ratio": 0.82,
       "patterns": []
     },
     {
@@ -3660,7 +3660,7 @@
       "ema20": 148.53,
       "ema50": 152.43,
       "ema200": 159.95,
-      "volume_ratio": 0.5,
+      "volume_ratio": 0.49,
       "patterns": []
     },
     {
@@ -3685,7 +3685,7 @@
       "ema20": 2131.57,
       "ema50": 2228.44,
       "ema200": 2510.97,
-      "volume_ratio": 1.21,
+      "volume_ratio": 1.2,
       "patterns": []
     },
     {
@@ -3709,7 +3709,7 @@
       "ema20": 1868.93,
       "ema50": 1852.4,
       "ema200": 1851.43,
-      "volume_ratio": 0.31,
+      "volume_ratio": 0.3,
       "patterns": []
     },
     {
@@ -3789,7 +3789,7 @@
       "ema20": 1375.83,
       "ema50": 1325.13,
       "ema200": 1233.33,
-      "volume_ratio": 1.05,
+      "volume_ratio": 1.04,
       "patterns": []
     },
     {
@@ -4146,7 +4146,7 @@
       "ema20": 3716.63,
       "ema50": 3941.1,
       "ema200": 4478.32,
-      "volume_ratio": 0.49,
+      "volume_ratio": 0.48,
       "patterns": []
     },
     {
@@ -4196,7 +4196,7 @@
       "ema20": 1083.87,
       "ema50": 1104.48,
       "ema200": 1183.38,
-      "volume_ratio": 0.38,
+      "volume_ratio": 0.37,
       "patterns": []
     },
     {
@@ -4222,7 +4222,7 @@
       "ema20": 211.34,
       "ema50": 212.0,
       "ema200": 231.99,
-      "volume_ratio": 0.31,
+      "volume_ratio": 0.3,
       "patterns": []
     },
     {
@@ -4297,7 +4297,7 @@
       "ema20": 1710.18,
       "ema50": 1675.01,
       "ema200": 1655.8,
-      "volume_ratio": 0.85,
+      "volume_ratio": 0.84,
       "patterns": []
     },
     {
@@ -4459,7 +4459,7 @@
       "ema20": 30903.23,
       "ema50": 32404.89,
       "ema200": 34963.27,
-      "volume_ratio": 1.58,
+      "volume_ratio": 1.57,
       "patterns": [
         "Hammer"
       ]
@@ -4715,7 +4715,7 @@
       "ema20": 1705.23,
       "ema50": 1660.29,
       "ema200": 1568.25,
-      "volume_ratio": 0.44,
+      "volume_ratio": 0.43,
       "patterns": []
     },
     {
@@ -4741,7 +4741,7 @@
       "ema20": 1838.74,
       "ema50": 1819.33,
       "ema200": 1754.75,
-      "volume_ratio": 0.41,
+      "volume_ratio": 0.4,
       "patterns": []
     },
     {
@@ -4896,7 +4896,7 @@
       "ema20": 82.33,
       "ema50": 82.01,
       "ema200": 80.26,
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.7,
       "patterns": []
     },
     {
@@ -4972,7 +4972,7 @@
       "ema20": 959.89,
       "ema50": 968.71,
       "ema200": 991.15,
-      "volume_ratio": 0.39,
+      "volume_ratio": 0.38,
       "patterns": []
     },
     {
@@ -4997,7 +4997,7 @@
       "ema20": 208.32,
       "ema50": 216.78,
       "ema200": 215.66,
-      "volume_ratio": 0.42,
+      "volume_ratio": 0.41,
       "patterns": []
     },
     {
@@ -5178,7 +5178,7 @@
       "ema20": 568.68,
       "ema50": 564.29,
       "ema200": 542.4,
-      "volume_ratio": 2.02,
+      "volume_ratio": 2.0,
       "patterns": []
     },
     {
@@ -5615,7 +5615,7 @@
       "ema20": 4518.63,
       "ema50": 4546.39,
       "ema200": 4826.67,
-      "volume_ratio": 3.13,
+      "volume_ratio": 3.14,
       "patterns": [
         "Bullish Engulfing"
       ]
@@ -5642,7 +5642,7 @@
       "ema20": 95.16,
       "ema50": 96.27,
       "ema200": 98.56,
-      "volume_ratio": 0.59,
+      "volume_ratio": 0.58,
       "patterns": []
     },
     {
@@ -5668,7 +5668,7 @@
       "ema20": 524.64,
       "ema50": 549.34,
       "ema200": 591.45,
-      "volume_ratio": 6.99,
+      "volume_ratio": 7.0,
       "patterns": []
     },
     {
@@ -5791,7 +5791,7 @@
       "ema20": 76.94,
       "ema50": 76.63,
       "ema200": 76.65,
-      "volume_ratio": 0.46,
+      "volume_ratio": 0.45,
       "patterns": []
     },
     {
@@ -5895,7 +5895,7 @@
       "ema20": 1693.91,
       "ema50": 1723.4,
       "ema200": 1855.88,
-      "volume_ratio": 1.43,
+      "volume_ratio": 1.42,
       "patterns": []
     },
     {
@@ -5945,7 +5945,7 @@
       "ema20": 940.78,
       "ema50": 904.53,
       "ema200": 838.35,
-      "volume_ratio": 0.28,
+      "volume_ratio": 0.27,
       "patterns": []
     },
     {
@@ -6021,7 +6021,7 @@
       "ema20": 4444.31,
       "ema50": 4472.44,
       "ema200": 4087.78,
-      "volume_ratio": 0.6,
+      "volume_ratio": 0.59,
       "patterns": []
     },
     {
@@ -6047,7 +6047,7 @@
       "ema20": 3968.68,
       "ema50": 3743.58,
       "ema200": 3174.81,
-      "volume_ratio": 0.37,
+      "volume_ratio": 0.36,
       "patterns": []
     },
     {
